@@ -1,0 +1,5 @@
+SELECT
+Count(*) AS clienti_totali,
+COUNTIF(churn = true) AS disdetta,
+ROUND(100 * COUNTIF(churn = true)/ COUNT(*), 1) AS Percentuale_disdetta
+ FROM `project-55cc7253-4665-4580-9e2.Telco.Telcocustomer`
