@@ -1,0 +1,7 @@
+SELECT
+contract,
+COUNT(*) AS Clienti,
+ROUND(100 * COUNTIF(Churn = TRUE)/COUNT(*), 1) AS Percentuale_disdetta
+FROM `project-55cc7253-4665-4580-9e2.Telco.Telcocustomer`
+GROUP BY contract
+ORDER BY percentuale_disdetta DESC
