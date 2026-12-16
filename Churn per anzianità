@@ -1,0 +1,11 @@
+SELECT
+ CASE
+     WHEN tenure <= 12 THEN '0-12 mesi'
+     WHEN tenure <= 36 THEN '12-36 mesi'
+     WHEN tenure > 36 THEN 'oltre 36 mesi'
+ END  AS Anzianita,
+ COUNT(*) AS Clienti,
+ ROUND(100 * COUNTIF(Churn = TRUE)/COUNT(*), 1) AS Percentuale_disdetta,
+FROM `project-55cc7253-4665-4580-9e2.Telco.Telcocustomer`
+GROUP BY Anzianita
+ORDER BY percentuale_disdetta DESC
