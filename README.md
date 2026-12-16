@@ -50,7 +50,7 @@ Non ho preso l'output per buono: in un caso Claude aveva indicato valori attesi 
 ## Dashboard
 (https://public.tableau.com/views/AnalisiClientiTelco/AnalisiClientiTelco)
 
-(Analisi%20Clienti%20Telco.png)
+Analisi Clienti Telco.png
 
 ## Contenuto del repository
 - `01_churn_totale.sql`, `02_churn_per_contratto.sql`, `03_churn_per_anzianita.sql`, `04_spesa_media.sql`: query SQL
