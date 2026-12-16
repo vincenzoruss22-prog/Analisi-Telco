@@ -1,0 +1,6 @@
+SELECT
+ churn,
+ COUNT(*) AS Clienti,
+ ROUND(AVG(MonthlyCharges),2)AS Spesa_mensile_media
+FROM `project-55cc7253-4665-4580-9e2.Telco.Telcocustomer`
+GROUP BY churn
